@@ -58,4 +58,4 @@ The tests cover summaries, combined filters, zero expenses, invalid rows, missin
 
 ## Submission commit
 
-Practice II code and test baseline: `972458da765635db98a97554151820676108815e`.
+Assessed code commit: `722e19e7633a4c6a6857d6475771294df81e3ed3`.
